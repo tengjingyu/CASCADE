@@ -1,7 +1,7 @@
 # CASCADE — code package
 
 Snapshot of the analysis and manuscript build for *CASCADE: separating ranking from
-claiming in signature-reversal drug repurposing* (Jingyu Teng, Tiantian Shao, Jiaxin Zhao, Xiuxiu Han, Chuan Gan and Meng Xia, Guangxi University of Chinese Medicine).
+claiming in signature-reversal drug repurposing* (Jingyu Teng, Tiantian Shao, Jiaxin Zhao, Chuan Gan, Guiying Luo and Meng Xia, Guangxi University of Chinese Medicine).
 Packed 2026-12-14 from git `07974e9`.
 
 ## Layout
